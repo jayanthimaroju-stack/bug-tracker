@@ -1,0 +1,31 @@
+<h2>Add Bug</h2>
+
+<form method="POST">
+    
+    <label for="title">Title:</label><br>
+    <input type="text" id="title" name="title" required><br><br>
+
+    <label for="description">Description:</label><br>
+    <input type="text" id="description" name="description" required><br><br>
+
+    <label for="assigned_to">Assign To:</label><br>
+    <input type="text" id="assigned_to" name="assigned_to" required><br><br>
+
+    <!-- STATUS -->
+    <label>Status:</label><br>
+<select name="status" id="status">
+    <option value="Open">Open</option>
+    <option value="In Progress">In Progress</option>
+    <option value="Fixed">Fixed</option>
+    <option value="Closed">Closed</option>
+</select><br><br>
+
+<label>Priority:</label><br>
+<select name="priority" id="priority">
+    <option value="Low">Low</option>
+    <option value="Medium">Medium</option>
+    <option value="High">High</option>
+    <option value="Critical">Critical</option>
+</select><br><br>
+    <button type="submit">Add Bug</button>  
+</form>
